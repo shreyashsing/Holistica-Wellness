@@ -98,9 +98,15 @@ const PatientStoriesPage = () => {
             <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
               Discover how our integrative healthcare approach has transformed lives across India
             </p>
-            <Button variant="secondary" size="xl" className="bg-white text-healing hover:bg-white/90">
-              Start Your Healing Journey
-            </Button>
+            <a
+              href="https://calendly.com/drdharmeshshah/consultation"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant="secondary" size="xl" className="bg-white text-healing hover:bg-white/90">
+                Start Your Healing Journey
+              </Button>
+            </a>
           </div>
         </div>
       </section>
@@ -191,9 +197,15 @@ const PatientStoriesPage = () => {
             Join thousands of patients who have transformed their health with our integrative approach
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="secondary" size="xl" className="bg-white text-healing hover:bg-white/90">
-              Book Your Consultation
-            </Button>
+            <a
+              href="https://calendly.com/drdharmeshshah/consultation"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant="secondary" size="xl" className="bg-white text-healing hover:bg-white/90">
+                Book Your Consultation
+              </Button>
+            </a>
             {/* <Button variant="outline" size="xl" className="border-white text-white hover:bg-white/10">
               Learn About Our Approach
             </Button> */}

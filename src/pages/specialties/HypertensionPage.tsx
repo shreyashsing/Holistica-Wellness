@@ -434,9 +434,15 @@ const HypertensionPage = () => {
               our program offers transformative solutions for lasting cardiovascular health.
             </p>
           </div>
-          <Button variant="healing" size="xl" className="text-lg px-8 py-4 bg-red-600 hover:bg-red-700">
-            Book your First Consultation
-          </Button>
+          <a
+            href="https://calendly.com/drdharmeshshah/consultation"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button variant="healing" size="xl" className="text-lg px-8 py-4 bg-red-600 hover:bg-red-700">
+              Book your First Consultation
+            </Button>
+          </a>
         </div>
       </section>
     </div>

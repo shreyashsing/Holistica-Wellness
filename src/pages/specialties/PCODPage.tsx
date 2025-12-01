@@ -433,9 +433,15 @@ const PCODPage = () => {
               our program offers transformative solutions for lasting reproductive health.
             </p>
           </div>
-          <Button variant="healing" size="xl" className="text-lg px-8 py-4 bg-pink-600 hover:bg-pink-700">
-            Book your First Consultation
-          </Button>
+          <a
+            href="https://calendly.com/drdharmeshshah/consultation"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button variant="healing" size="xl" className="text-lg px-8 py-4 bg-pink-600 hover:bg-pink-700">
+              Book your First Consultation
+            </Button>
+          </a>
         </div>
       </section>
     </div>

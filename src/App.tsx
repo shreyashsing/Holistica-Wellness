@@ -4,6 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
 import Layout from "./components/Layout";
+import ScrollToTop from "./components/ScrollToTop";
 import Index from "./pages/Index";
 import AboutPage from "./pages/AboutPage";
 import PatientStoriesPage from "./pages/PatientStoriesPage";
@@ -70,6 +71,14 @@ import HBEQPage from "./pages/diagnostics/HBEQPage";
 import LifePurposeQuotientPage from "./pages/diagnostics/LifePurposeQuotientPage";
 import MetabolicAssessmentPage from "./pages/diagnostics/MetabolicAssessmentPage";
 
+// Diagnostic Package pages
+import LifeCodePage from "./pages/diagnostics/packages/LifeCodePage";
+import VitalCodePage from "./pages/diagnostics/packages/VitalCodePage";
+import BioCodePage from "./pages/diagnostics/packages/BioCodePage";
+import NeuroCodePage from "./pages/diagnostics/packages/NeuroCodePage";
+import LongevityCodePage from "./pages/diagnostics/packages/LongevityCodePage";
+import EternaCodePage from "./pages/diagnostics/packages/EternaCodePage";
+
 const queryClient = new QueryClient();
 
 function App() {
@@ -78,6 +87,7 @@ function App() {
       <TooltipProvider>
         <Toaster />
         <BrowserRouter>
+          <ScrollToTop />
           <Routes>
             <Route path="/" element={<Layout><Outlet /></Layout>}>
               <Route index element={<Index />} />
@@ -144,6 +154,14 @@ function App() {
               <Route path="diagnostics/hbeq" element={<HBEQPage />} />
               <Route path="diagnostics/life-purpose" element={<LifePurposeQuotientPage />} />
               <Route path="diagnostics/metabolic-assessment" element={<MetabolicAssessmentPage />} />
+
+              {/* Diagnostic Package Routes */}
+              <Route path="diagnostics/packages/life-code" element={<LifeCodePage />} />
+              <Route path="diagnostics/packages/vital-code" element={<VitalCodePage />} />
+              <Route path="diagnostics/packages/bio-code" element={<BioCodePage />} />
+              <Route path="diagnostics/packages/neuro-code" element={<NeuroCodePage />} />
+              <Route path="diagnostics/packages/longevity-code" element={<LongevityCodePage />} />
+              <Route path="diagnostics/packages/eterna-code" element={<EternaCodePage />} />
               
               <Route path="*" element={<NotFound />} />
             </Route>

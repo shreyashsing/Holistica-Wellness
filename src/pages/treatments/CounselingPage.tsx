@@ -163,9 +163,15 @@ const CounselingPage = () => {
             Take the first step towards emotional wellness and personal empowerment.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white text-teal-600 hover:bg-white/90 px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
-              Book Consultation
-            </button>
+            <a
+              href="https://calendly.com/drdharmeshshah/consultation"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <button className="bg-white text-teal-600 hover:bg-white/90 px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
+                Book Consultation
+              </button>
+            </a>
             {/* <button className="border-2 border-white text-white hover:bg-white/10 px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
               Learn More
             </button> */}

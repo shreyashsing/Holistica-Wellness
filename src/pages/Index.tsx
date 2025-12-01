@@ -41,14 +41,15 @@ const Index = () => {
             </div>
             
             <div className="relative">
-              <div className="grid grid-cols-2 gap-4">
-                <div className="space-y-4">
-                  <img src="/man-lifestyle-background-relax-grass-carefree.jpg" alt="Holistic healing environment" className="rounded-lg shadow-2xl transform hover:scale-105 transition-transform duration-300" />
-                  <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ayurvedic treatment" className="rounded-lg shadow-2xl transform hover:scale-105 transition-transform duration-300" />
-                </div>
-                <div className="space-y-4 mt-8">
-                  <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Meditation and wellness" className="rounded-lg shadow-2xl transform hover:scale-105 transition-transform duration-300" />
-                  <img src="/health-life-medical-exercise-concept.jpg" alt="Modern medical facility" className="rounded-lg shadow-2xl transform hover:scale-105 transition-transform duration-300" />
+              <div className="relative w-full rounded-lg shadow-2xl overflow-hidden border border-white/20 bg-black/40">
+                <div className="relative pt-[56.25%]">
+                  <iframe
+                    className="absolute inset-0 w-full h-full"
+                    src="https://www.youtube.com/embed/fSEyrwK0VnE"
+                    title="Holistica World Introduction"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  />
                 </div>
               </div>
             </div>

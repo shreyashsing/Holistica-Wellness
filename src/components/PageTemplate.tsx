@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ArrowRight, CheckCircle } from "lucide-react";
-import { Link } from "react-router-dom";
 import PatientTestimonials from "@/components/PatientTestimonials";
 
 interface PageTemplateProps {
@@ -74,12 +73,16 @@ const PageTemplate = ({
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
                 {overview}
               </p>
-              <Link to="/#contact">
+              <a
+                href="https://calendly.com/drdharmeshshah/consultation"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Button variant="healing" size="lg">
                   Schedule Consultation
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
-              </Link>
+              </a>
             </div>
             {safeApproach.length > 0 && (
               <Card className="p-8 shadow-soft border-healing/20">
@@ -139,11 +142,15 @@ const PageTemplate = ({
             Experience personalized care that addresses your unique health needs.
           </p>
           <div className="flex justify-center">
-            <Link to="/#contact">
+            <a
+              href="https://calendly.com/drdharmeshshah/consultation"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Button variant="secondary" size="xl" className="bg-white text-healing hover:bg-white/90">
                 Book Consultation
               </Button>
-            </Link>
+            </a>
           </div>
         </div>
       </section>

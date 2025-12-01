@@ -99,6 +99,17 @@ const Navigation = () => {
         { name: "DNA Telomere Assay", href: "/diagnostics/telomere" },
         { name: "Gut Microbiome Test", href: "/diagnostics/gut-microbiome-test" }
       ]
+    },
+    {
+      category: "HealthCode Packages",
+      tests: [
+        { name: "LifeCode (₹5,900)", href: "/diagnostics/packages/life-code" },
+        { name: "VitalCode (₹8,900)", href: "/diagnostics/packages/vital-code" },
+        { name: "BioCode (₹18,900)", href: "/diagnostics/packages/bio-code" },
+        { name: "NeuroCode (₹30,900)", href: "/diagnostics/packages/neuro-code" },
+        { name: "LongevityCode (₹49,000)", href: "/diagnostics/packages/longevity-code" },
+        { name: "EternaCode (₹69,000)", href: "/diagnostics/packages/eterna-code" }
+      ]
     }
   ];
 

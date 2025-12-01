@@ -31,10 +31,15 @@ const OncoCarePage = () => {
               An Integrative Cancer Care Program combining medical science with ancient wisdom, emotional healing, and personalized nutrition.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button variant="secondary" size="xl" className="bg-white text-black hover:bg-white/90">
-                Start Your Healing Journey
-              </Button>
-              
+              <a
+                href="https://calendly.com/drdharmeshshah/consultation"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Button variant="secondary" size="xl" className="bg-white text-black hover:bg-white/90">
+                  Start Your Healing Journey
+                </Button>
+              </a>
             </div>
           </div>
         </div>
@@ -370,9 +375,15 @@ const OncoCarePage = () => {
             Don't just treat the disease — heal the whole you. Let us walk beside you.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="secondary" size="xl" className="bg-white text-rose-600 hover:bg-white/90">
-              Book a Free Call
-            </Button>
+            <a
+              href="https://calendly.com/drdharmeshshah/consultation"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant="secondary" size="xl" className="bg-white text-rose-600 hover:bg-white/90">
+                Book a Free Call
+              </Button>
+            </a>
             {/* <Button variant="outline" size="xl" className="border-white text-white hover:bg-white/10">
               Join the Program
             </Button> */}
