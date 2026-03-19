@@ -81,7 +81,7 @@ const LifestyleAssessmentPage = () => {
                     <Clock className="h-4 w-4 mr-2" />
                     Duration:
                   </span>
-                  <span className="font-medium">45-60 minutes</span>
+                  <span className="font-medium">5-10 minutes</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="flex items-center text-muted-foreground">

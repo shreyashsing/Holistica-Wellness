@@ -26,7 +26,7 @@ const PFTPage = () => {
       ]}
       icon={<Activity className="h-12 w-12 text-white" />}
       gradientClass="bg-gradient-to-br from-blue-500 to-cyan-600"
-      backgroundImage="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+      backgroundImage="/PFT.jpeg"
     />
   );
 };

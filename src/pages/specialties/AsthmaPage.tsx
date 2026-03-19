@@ -26,7 +26,7 @@ const AsthmaPage = () => {
         ]}
         icon={<Wind className="h-12 w-12 text-white" />}
         gradientClass="bg-gradient-to-br from-cyan-400 to-blue-500"
-        backgroundImage="/senior-woman-with-medical-problems.jpg"
+        backgroundImage="/PFT.jpeg"
       />
 
       {/* Success Results Section */}

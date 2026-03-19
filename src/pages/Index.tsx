@@ -108,7 +108,7 @@ const Index = () => {
                 <div className="w-20 h-20 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform shadow-lg">
                   <Stethoscope className="h-10 w-10 text-white" />
                 </div>
-                <CardTitle className="text-2xl text-teal-700">Advanced Medicine</CardTitle>
+                <CardTitle className="text-2xl text-teal-700">Modern Medicine</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription className="text-base text-gray-600">

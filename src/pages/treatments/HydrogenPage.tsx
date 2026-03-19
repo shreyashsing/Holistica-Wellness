@@ -9,7 +9,7 @@ const HydrogenPage = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url(/woman-getting-skin-treatment-spa.jpg)"
+            backgroundImage: "url(/HHO.jpeg)"
           }}
         ></div>
     

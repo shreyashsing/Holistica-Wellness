@@ -9,7 +9,7 @@ const PhysicalTherapyPage = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url('/medium-shot-man-helping-patient-physiotherapy.jpg')"
+            backgroundImage: "url('/physio.jpeg')"
           }}
         ></div>
         

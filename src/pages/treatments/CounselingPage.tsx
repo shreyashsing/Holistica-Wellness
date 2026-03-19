@@ -9,7 +9,7 @@ const CounselingPage = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url(/woman-with-hands-together-talking-with-counselor.jpg)"
+            backgroundImage: "url(/COUNSELINGMAIN.jpeg)"
           }}
         ></div>
   
@@ -45,7 +45,7 @@ const CounselingPage = () => {
             </div>
             <div className="flex justify-center">
               <img 
-                src="/counsel.jpeg" 
+                src="/COUNSELING.jpeg" 
                 alt="Mental health counseling" 
                 className="rounded-lg shadow-soft max-w-md w-full"
               />

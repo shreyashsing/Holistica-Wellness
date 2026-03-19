@@ -22,7 +22,7 @@ const YogaTherapyPage = () => {
       ]}
       icon={<Smile className="h-12 w-12 text-white" />}
       gradientClass="bg-gradient-to-br from-purple-500 to-pink-500"
-      backgroundImage="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+      backgroundImage="/YOGA.jpeg"
     />
   );
 };

@@ -58,7 +58,6 @@ const Navigation = () => {
       category: "Lifestyle & Wellness",
       tests: [
         { name: "Lifestyle Assessment", href: "/diagnostics/lifestyle-assessment" },
-        { name: "Perceived Stress Scale (PSS)", href: "/diagnostics/pss" },
         { name: "Vitals Monitoring", href: "/diagnostics/vitals" },
         { name: "Legacy Quotient", href: "/diagnostics/legacy-quotient" },
         { name: "Life Purpose Quotient", href: "/diagnostics/life-purpose" }
@@ -88,7 +87,12 @@ const Navigation = () => {
       tests: [
         { name: "QEEG Brain Mapping", href: "/diagnostics/qeeg" },
         { name: "Mind Age Assessment", href: "/diagnostics/mind-age" },
-        { name: "PHQ-9 Depression Scale", href: "/diagnostics/phq9" }
+        { name: "PHQ-9 Depression Scale", href: "/diagnostics/phq9" },
+        { name: "Perceived Stress Scale (PSS)", href: "/diagnostics/pss" },
+        { name: "EAT", href: "/diagnostics/phq9" },
+        { name: "PSS", href: "/diagnostics/phq9" },
+        { name: "SIRS", href: "/diagnostics/phq9" },
+        { name: "Psychoeducational Wellbeing", href: "/diagnostics/phq9" }
       ]
     },
     {
@@ -103,12 +107,12 @@ const Navigation = () => {
     {
       category: "HealthCode Packages",
       tests: [
-        { name: "LifeCode (₹5,900)", href: "/diagnostics/packages/life-code" },
-        { name: "VitalCode (₹8,900)", href: "/diagnostics/packages/vital-code" },
-        { name: "BioCode (₹18,900)", href: "/diagnostics/packages/bio-code" },
-        { name: "NeuroCode (₹30,900)", href: "/diagnostics/packages/neuro-code" },
-        { name: "LongevityCode (₹49,000)", href: "/diagnostics/packages/longevity-code" },
-        { name: "EternaCode (₹69,000)", href: "/diagnostics/packages/eterna-code" }
+        { name: "LifeCode", href: "/diagnostics/packages/life-code" },
+        { name: "VitalCode", href: "/diagnostics/packages/vital-code" },
+        { name: "BioCode", href: "/diagnostics/packages/bio-code" },
+        { name: "NeuroCode", href: "/diagnostics/packages/neuro-code" },
+        { name: "LongevityCode", href: "/diagnostics/packages/longevity-code" },
+        { name: "EternaCode", href: "/diagnostics/packages/eterna-code" }
       ]
     }
   ];
